@@ -1,0 +1,20 @@
+{
+  "name": "itables",
+  "package": "itables",
+  "version": "1.0.0",
+  "title": "مكتبة itables — مكتبة itables للغة APL للغة APL",
+  "description": "مكتبة itables للغة APL. كلمات عربية للغة APL تلف حزمة itables.",
+  "entry": "itables_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "itables"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "itables"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-itables"
+}

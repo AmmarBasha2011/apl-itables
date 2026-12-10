@@ -3,7 +3,7 @@
  "package": "itables",
  "version": "1.0.0",
  "title": "مكتبة itables للغة APL",
- "description": "مكتبة itables للغة APL. كلمات عربية للغة APL تلف حزمة itables.",
+ "description": "عرض DataFrames كجداول تفاعلية بأسماء عربية: ملف الإعدادات وخياراته.",
  "entry": "itables_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

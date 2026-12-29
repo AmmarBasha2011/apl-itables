@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة itables للغة APL
 
 مكتبة itables للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `itables`.
